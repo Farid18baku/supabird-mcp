@@ -3,6 +3,7 @@
 <img src="assets/supabird-icon-512.png" width="96" alt="SupaBird logo" />
 
 [![SupaBird MCP connector](https://glama.ai/mcp/connectors/io.supabird/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.supabird/mcp)
+[![Listed on HookMCP](https://hookmcp.com/badge.svg)](https://hookmcp.com)
 
 The official remote MCP server for [SupaBird](https://supabird.io), your social media growth agent. Bring your SupaBird account into Claude, Cursor, VS Code, Gemini CLI or any MCP client: find viral content, write in your voice, and schedule posts across all major social media platforms.
 
