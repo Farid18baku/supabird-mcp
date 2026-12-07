@@ -187,6 +187,7 @@ Use [`mcp-remote`](https://www.npmjs.com/package/mcp-remote) as a local bridge:
 - Website: https://supabird.io
 - App: https://x.supabird.io
 - MCP feature page: https://supabird.io/features/x-twitter-mcp
+- Help pages for the SupaBird plugins and browser extension: [docs/integrations](docs/integrations/README.md)
 - Privacy: https://supabird.io/privacy · Terms: https://supabird.io/terms
 - Made by [@hustle_fred](https://x.com/hustle_fred) and [@kjuriousBeing](https://x.com/kjuriousBeing)
 
