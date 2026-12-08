@@ -153,6 +153,8 @@ claude mcp add --transport http supabird https://api.supabird.io/mcp
 /plugin install supabird --marketplace Farid18baku/supabird-mcp
 ```
 
+The plugin connects Claude Code to the SupaBird MCP server (`.mcp.json`) and adds one skill (`skills/supabird/SKILL.md`) that teaches Claude how to draft, schedule and review posts with the SupaBird tools. After installing, run `/mcp`, choose `supabird` and sign in with your SupaBird account.
+
 ### Cursor
 Add to `~/.cursor/mcp.json`:
 ```json
