@@ -5,7 +5,7 @@
 [![SupaBird MCP connector](https://glama.ai/mcp/connectors/io.supabird/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.supabird/mcp)
 [![Listed on HookMCP](https://hookmcp.com/badge.svg)](https://hookmcp.com)
 
-The official remote MCP server for [SupaBird](https://supabird.io), your social media growth agent. Bring your SupaBird account into Claude, Cursor, VS Code, Gemini CLI or any MCP client: find viral content, write in your voice, and schedule posts across all major social media platforms.
+The official remote MCP server for [SupaBird](https://supabird.io), your social media growth agent. Bring your SupaBird account into Claude, Cursor, VS Code, Google Antigravity, Gemini CLI or any MCP client: find viral content, write in your voice, and schedule posts across all major social media platforms.
 
 - **Endpoint:** `https://api.supabird.io/mcp`
 - **Transport:** Streamable HTTP
@@ -168,6 +168,18 @@ Add to `~/.cursor/mcp.json`:
 ### VS Code
 ```bash
 code --add-mcp '{"name":"supabird","type":"http","url":"https://api.supabird.io/mcp"}'
+```
+
+### Google Antigravity (plugin)
+```bash
+agy plugin install https://github.com/Farid18baku/supabird-mcp
+```
+
+The plugin connects Antigravity (App, CLI and IDE) to the SupaBird MCP server (`mcp_config.json`) and adds one skill (`skills/supabird/SKILL.md`). After installing, sign in with your SupaBird account: in the CLI run `/mcp`, choose `supabird` and pick **Authenticate**; in the App open Customizations → Installed → MCP Servers and click **Authenticate**. Finish the sign-in in your browser and paste the code it shows.
+
+To add only the MCP server, without the plugin:
+```bash
+agy mcp add supabird https://api.supabird.io/mcp
 ```
 
 ### Gemini CLI

@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "supabird": {
+      "serverUrl": "https://api.supabird.io/mcp"
+    }
+  }
+}

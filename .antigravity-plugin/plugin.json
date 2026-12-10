@@ -1,0 +1,29 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "supabird",
+  "displayName": "SupaBird",
+  "description": "SupaBird is your social media growth agent. Find viral content, write in your voice and schedule posts across all major social platforms.",
+  "version": "1.0.0",
+  "logo": "assets/supabird-icon-512.png",
+  "suggestedPrompts": [
+    "Find viral posts about AI agents from this week and draft 3 posts in my style",
+    "Show my scheduled posts and my free posting slots for this week",
+    "Review how my posts performed yesterday and suggest what to post next"
+  ],
+  "author": {
+    "name": "SupaBird",
+    "email": "farid@supabird.io",
+    "url": "https://supabird.io"
+  },
+  "homepage": "https://supabird.io",
+  "repository": "https://github.com/Farid18baku/supabird-mcp",
+  "license": "MIT",
+  "keywords": [
+    "social-media",
+    "marketing",
+    "scheduling",
+    "content",
+    "growth",
+    "mcp"
+  ]
+}
