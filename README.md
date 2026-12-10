@@ -14,7 +14,7 @@ The official remote MCP server for [SupaBird](https://supabird.io), your social 
 
 ## What it can do
 
-64 tools:
+67 tools:
 
 ### Writing
 
@@ -32,6 +32,7 @@ The official remote MCP server for [SupaBird](https://supabird.io), your social 
 | --- | --- |
 | `generate_ideas` | Generate post ideas from your posts or a creator's, in your style or theirs |
 | `generate_ideas_from_posts` | Generate ideas from specific posts you pass in |
+| `generate_posts_from_video` | Write posts in your voice from a YouTube video's transcript |
 | `check_ideas_status` | Get the results of an idea-generation job |
 | `get_saved_ideas` | Ideas you saved in SupaBird |
 
@@ -76,6 +77,8 @@ The official remote MCP server for [SupaBird](https://supabird.io), your social 
 | --- | --- |
 | `search_tweets` | Find posts with SupaBird Magic Search, in plain language |
 | `filter_posts` | Filter posts loaded from a list or community by what you describe |
+| `get_content_machine_feed` | Your Content Machine feed: the posts SupaBird picked for you today, per search |
+| `save_content_machine_post` | Save a post from your Content Machine feed to your library |
 | `search_users` | Search accounts by keyword |
 | `get_trends` | Trending topics for a location |
 | `get_article` | Read an X Article |
