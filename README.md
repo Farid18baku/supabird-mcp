@@ -175,10 +175,10 @@ code --add-mcp '{"name":"supabird","type":"http","url":"https://api.supabird.io/
 
 ### Google Antigravity (plugin)
 ```bash
-agy plugin install https://github.com/Farid18baku/supabird-mcp
+agy plugin install https://github.com/Farid18baku/supabird-mcp/tree/main/plugins/antigravity
 ```
 
-The plugin connects Antigravity (App, CLI and IDE) to the SupaBird MCP server (`mcp_config.json`) and adds one skill (`skills/supabird/SKILL.md`). After installing, sign in with your SupaBird account: in the CLI run `/mcp`, choose `supabird` and pick **Authenticate**; in the App open Customizations → Installed → MCP Servers and click **Authenticate**. Finish the sign-in in your browser and paste the code it shows.
+The plugin connects Antigravity (App, CLI and IDE) to the SupaBird MCP server and adds one skill. It lives in [`plugins/antigravity/`](https://github.com/Farid18baku/supabird-mcp/tree/main/plugins/antigravity) (`.antigravity-plugin/plugin.json`, `mcp_config.json`, `skills/supabird/SKILL.md`). After installing, sign in with your SupaBird account: in the CLI run `/mcp`, choose `supabird` and pick **Authenticate**; in the App open Customizations → Installed → MCP Servers and click **Authenticate**. Finish the sign-in in your browser and paste the code it shows.
 
 To add only the MCP server, without the plugin:
 ```bash
@@ -204,7 +204,7 @@ Use [`mcp-remote`](https://www.npmjs.com/package/mcp-remote) as a local bridge:
 - Website: https://supabird.io
 - App: https://x.supabird.io
 - MCP feature page: https://supabird.io/features/x-twitter-mcp
-- Help pages for the SupaBird plugins and browser extension: [docs/integrations](docs/integrations/README.md)
+- Help pages for the SupaBird plugins and browser extension: [docs/integrations](https://github.com/Farid18baku/supabird-mcp/blob/main/docs/integrations/README.md)
 - Privacy: https://supabird.io/privacy · Terms: https://supabird.io/terms
 - Made by [@hustle_fred](https://x.com/hustle_fred) and [@kjuriousBeing](https://x.com/kjuriousBeing)
 

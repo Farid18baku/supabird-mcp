@@ -3,12 +3,12 @@
   "name": "supabird",
   "displayName": "SupaBird",
   "description": "SupaBird is your social media growth agent. Find viral content, write in your voice and schedule posts across all major social platforms.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "logo": "assets/supabird-icon-512.png",
   "suggestedPrompts": [
-    "Find viral posts about AI agents from this week and draft 3 posts in my style",
-    "Show my scheduled posts and my free posting slots for this week",
-    "Review how my posts performed yesterday and suggest what to post next"
+    "Use SupaBird to find viral posts about AI agents from this week and draft 3 posts in my style",
+    "Show my SupaBird scheduled posts and my free posting slots for this week",
+    "Use SupaBird to review how my posts performed yesterday and suggest what to post next"
   ],
   "author": {
     "name": "SupaBird",
