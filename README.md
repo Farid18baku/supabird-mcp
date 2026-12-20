@@ -190,6 +190,13 @@ agy mcp add supabird https://api.supabird.io/mcp
 gemini extensions install https://github.com/Farid18baku/supabird-mcp
 ```
 
+### Agent skill (skills.sh)
+Add the SupaBird skill to Claude Code, Cursor, Codex and other agents with the [`skills`](https://skills.sh) CLI:
+```bash
+npx skills add Farid18baku/supabird-mcp
+```
+For scripting with the REST API instead of MCP, see [`Farid18baku/supabird-skills`](https://github.com/Farid18baku/supabird-skills) (`npx skills add Farid18baku/supabird-skills`).
+
 ### Clients without remote/OAuth support
 Use [`mcp-remote`](https://www.npmjs.com/package/mcp-remote) as a local bridge:
 ```json
