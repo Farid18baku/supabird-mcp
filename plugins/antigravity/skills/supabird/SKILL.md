@@ -29,14 +29,14 @@ SupaBird usage is paid from the user's SupaBird credit balance: **1 credit = $0.
 | Posting and cross-posting | `schedule_post`, `schedule_saved_post`, `cross_post` | Free (except X, $0.03 per post); see "Posting cost" below |
 | Writing 1 to 5 drafts | `write_in_my_style`, `write_in_supabird_style`, `write_like_my_creators`, `write_like_creator` | about 1, up to 3.3 |
 | Learning a creator's style | `learn_creator_style` | about 9, up to 14 |
-| 5 to 20 post ideas | `generate_ideas`, `generate_ideas_from_posts` | about 6, up to 47 (more ideas cost more) |
-| Posts from a YouTube video | `generate_posts_from_video` | about 7 (longer videos cost more) |
+| 5 to 20 post ideas | `generate_ideas`, `generate_ideas_from_posts` | about 6, up to 47 (more ideas cost more); from January 1, 2027 about twice that |
+| Posts from a YouTube video | `generate_posts_from_video` | about 7 (longer videos cost more); from January 1, 2027 about twice that |
 | X search | `search_tweets` | about 6, 9 in 10 calls under 23, up to 76 |
 | Filtering up to 40 posts | `filter_posts` | under 1 |
 | A day's X performance report | `get_daily_performance_report` | often free; about 0.6, up to 2.7 |
 | New Content Machine search | `create_content_machine_search` | about 5, large run 9 |
 | One more Content Machine run | `find_more_content_machine_posts` | about 2, large run 5 |
-| A post from a Content Machine post | `write_from_content_machine_post` | about 0.6, up to 1.7 |
+| A post from a Content Machine post | `write_from_content_machine_post` | about 0.6, up to 1.7; from January 1, 2027 about twice that |
 | New Engage Discover search, or one more run | `create_discover_search`, `find_more_discover_posts` | about 6 (X only), about 11 (every network), large run 35 |
 | Changing a Discover search | `update_discover_search` | free, unless the search words change: then one run as above |
 | New comments and replies | `get_comments` | about 1, up to 2 |
@@ -49,7 +49,6 @@ SupaBird usage is paid from the user's SupaBird credit balance: **1 credit = $0.
 
 - Content Machine and Discover searches read each network the user picks: Reddit, LinkedIn, YouTube and Instagram 0.38 credits per network per search, X 0.03 per post read, web news 0.024 per query; TikTok, Threads and Bluesky are free. More networks cost more.
 - An X data page is usually about 20 items. Reading the next page (with `cursor`) is a new paid call.
-- From January 1, 2027 the tools priced on Gemini tokens (`generate_ideas`, `generate_ideas_from_posts`, `generate_posts_from_video`, `write_from_content_machine_post`) cost about twice as much.
 
 **Posting cost.** Calling `schedule_post` or `schedule_saved_post` costs nothing. X charges for each post that goes out, and SupaBird passes that on when the post is published on X, not when it is scheduled:
 
