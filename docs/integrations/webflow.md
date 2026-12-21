@@ -6,7 +6,7 @@ SupaBird is a social media growth agent. It supports all major social media plat
 
 ## What it does
 
-- Open the app and the composer is already filled in from the page you have selected: its title, its SEO or Open Graph description, its Open Graph image and its live link (your site's production domain plus the page's path).
+- Open the app and the composer is already filled in from the page you have selected: its title, its SEO or Open Graph description, its Open Graph image and its live link (your site's published domain, or its webflow.io address if that is the only one, plus the page's path).
 - Switch pages in the Designer and the post follows.
 - Write a post or a thread, add photos and emoji.
 - A Published screen shows a View link for every network, or the reason a network failed.
@@ -28,7 +28,7 @@ The app is free to install. The SupaBird service is paid, with a free trial.
 2. Go to **Profile**, then **API & Apps**, and create an API key.
 3. Open the app and paste the key once. It stays in your browser on this device.
 
-You paste the key once. To stop using it, revoke it in SupaBird under Profile, then API & Apps.
+You paste the key once. To remove it from this browser, press **Disconnect** at the top right of the app. To stop the key working everywhere, revoke it in SupaBird under Profile, then API & Apps.
 
 ## How to post, schedule or save a draft
 
