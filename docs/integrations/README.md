@@ -12,7 +12,8 @@ All of them need a SupaBird account. SupaBird is a paid tool with a free trial. 
 | Webflow | [webflow.md](webflow.md) |
 | Obsidian | [obsidian.md](obsidian.md) |
 | Airtable | [airtable.md](airtable.md) |
+| Strands Agents (Python) | [strands.md](strands.md) |
 
-Each plugin connects with an API key. Create one in [x.supabird.io](https://x.supabird.io) under Profile, then API & Apps.
+Each plugin connects with an API key. Create one in [x.supabird.io](https://x.supabird.io) under Profile, then API & Apps. The Strands Agents guide uses the MCP server and signs in with OAuth instead.
 
 Support: [farid@supabird.io](mailto:farid@supabird.io) · [Privacy](https://supabird.io/privacy) · [Terms](https://supabird.io/terms)

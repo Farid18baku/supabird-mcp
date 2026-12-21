@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "supabird",
+  "version": "1.0.0",
+  "description": "Turn releases and merged work into social posts, plan the week, schedule with your approval and review results through SupaBird. Paid service with a free trial.",
+  "author": { "name": "SupaBird", "url": "https://supabird.io" },
+  "homepage": "https://supabird.io",
+  "repository": "https://github.com/Farid18baku/supabird-mcp",
+  "license": "MIT",
+  "keywords": ["social-media", "scheduling", "marketing", "content", "release-announcements", "build-in-public", "mcp"]
+}
