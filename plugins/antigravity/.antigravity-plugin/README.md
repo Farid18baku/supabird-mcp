@@ -11,7 +11,7 @@ It has no hooks, no binaries and no local code.
 
 ## Requirements
 
-A SupaBird account ([start a free trial](https://x.supabird.io/auth)). Usage is paid from your SupaBird credit wallet: viral content search $0.25, engage search $0.05, one idea $0.01, posting or cross-posting $0.03. The agent shows the cost and asks before every paid call.
+A SupaBird account ([start a free trial](https://x.supabird.io/auth)). Usage is paid from your SupaBird credit wallet: viral content search $0.25, engage search $0.05, one idea $0.01, posting and cross-posting free (except X, $0.03 per post). The agent shows the cost and asks before every paid call.
 
 ## Install
 
