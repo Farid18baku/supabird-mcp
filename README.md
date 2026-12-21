@@ -173,6 +173,16 @@ Add to `~/.cursor/mcp.json`:
 code --add-mcp '{"name":"supabird","type":"http","url":"https://api.supabird.io/mcp"}'
 ```
 
+### Kiro
+[Add SupaBird to Kiro](https://kiro.dev/launch/mcp/add?name=supabird&config=%7B%22url%22%3A%22https%3A%2F%2Fapi.supabird.io%2Fmcp%22%2C%22disabled%22%3Afalse%2C%22autoApprove%22%3A%5B%5D%7D) opens Kiro with the server pre-filled; then sign in with your SupaBird account when Kiro asks. Or add it by hand to `~/.kiro/settings/mcp.json`:
+```json
+{
+  "mcpServers": {
+    "supabird": { "url": "https://api.supabird.io/mcp" }
+  }
+}
+```
+
 ### Google Antigravity (plugin)
 ```bash
 agy plugin install https://github.com/Farid18baku/supabird-mcp/tree/main/plugins/antigravity
