@@ -35,7 +35,7 @@ SupaBird usage is paid from the user's SupaBird credit wallet (1 credit = $0.01)
 | Posting and cross-posting | `schedule_post`, `schedule_saved_post`, `cross_post` | $0.03 per post or cross-post |
 | Reading an X article | `get_article` | charged per article from the wallet |
 
-**Paid-tool gate.** Before every call to `search_tweets`, `generate_ideas`, `generate_ideas_from_posts`, `generate_posts_from_video`, `write_in_my_style`, `write_in_supabird_style`, `write_like_my_creators`, `write_like_creator` or `learn_creator_style`:
+**Paid-tool gate.** Before every call to `search_tweets`, `generate_ideas`, `generate_ideas_from_posts`, `generate_posts_from_video`, `write_in_my_style`, `write_in_supabird_style`, `write_like_my_creators`, `write_like_creator`, `learn_creator_style` or `get_article`:
 
 1. Tell the user which tool you are about to call, with its parameters (the search prompt, the topic or text, the creator, the video URL) and the count (number of searches, ideas or drafts).
 2. Show the estimated credit cost from the table (count times price). Where the table has no fixed price, say that the call spends credits and that you cannot give the exact amount.
@@ -46,7 +46,7 @@ Never run several searches or idea jobs for one request unless the user approved
 ## Rules that apply to every task
 
 1. **Confirm before anything goes out or changes.** Wait for an explicit yes before each of these calls, after showing exactly what will happen:
-   - `schedule_post`, `schedule_saved_post`, `cross_post`, `unschedule_post`: the exact post text, the date and time, and the networks.
+   - `schedule_post`, `schedule_saved_post`, `cross_post`, `unschedule_post`: the exact post text, the date and time, the networks, and the credit cost ($0.03 per post or cross-post; none for `unschedule_post`).
    - `add_posting_slot`, `update_posting_slot`, `remove_posting_slot`: the slot being added, changed or removed, with its day and time (for an update, the old and the new values).
    - `save_content_machine_post`: the post being saved to the user's library (author and text).
    - `learn_creator_style`: the creator whose style will be learned and added to the user's account, together with the credit cost (see the paid-tool gate).

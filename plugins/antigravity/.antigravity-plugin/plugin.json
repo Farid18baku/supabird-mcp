@@ -3,7 +3,7 @@
   "name": "supabird",
   "displayName": "SupaBird",
   "description": "SupaBird is your social media growth agent. Find viral content, write in your voice and schedule posts across all major social platforms.",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "logo": "assets/supabird-icon-512.png",
   "suggestedPrompts": [
     "Use SupaBird to find viral posts about AI agents from this week and draft 3 posts in my style",
@@ -12,7 +12,6 @@
   ],
   "author": {
     "name": "SupaBird",
-    "email": "farid@supabird.io",
     "url": "https://supabird.io"
   },
   "homepage": "https://supabird.io",

@@ -15,14 +15,16 @@ A SupaBird account ([start a free trial](https://x.supabird.io/auth)). Usage is 
 
 ## Install
 
-```bash
-agy plugin install supabird@antigravity-plugins-partners
-```
-
-or straight from GitHub:
+Straight from GitHub (works now):
 
 ```bash
 agy plugin install https://github.com/Farid18baku/supabird-mcp/tree/main/plugins/antigravity
+```
+
+From the Antigravity plugin catalog (works once SupaBird is published there):
+
+```bash
+agy plugin install supabird@antigravity-plugins-partners
 ```
 
 ## Sign in
