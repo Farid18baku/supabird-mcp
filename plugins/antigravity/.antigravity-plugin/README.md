@@ -4,14 +4,14 @@ SupaBird is your social media growth agent. Find viral content, write in your vo
 
 This plugin adds:
 
-- the SupaBird remote MCP server (`https://api.supabird.io/mcp`, Streamable HTTP, OAuth 2.1 with PKCE), 67 tools
+- the SupaBird remote MCP server (`https://api.supabird.io/mcp`, Streamable HTTP, OAuth 2.1 with PKCE), 85 tools
 - one skill, `supabird`, that tells the agent how to draft, schedule and review posts, and to ask you before anything is posted, changed or charged
 
 It has no hooks, no binaries and no local code.
 
 ## Requirements
 
-A SupaBird account ([start a free trial](https://x.supabird.io/auth)). Usage is paid from your SupaBird credit wallet: viral content search $0.25, engage search $0.05, one idea $0.01, posting and cross-posting free (except X, $0.03 per post). The agent shows the cost and asks before every paid call.
+A SupaBird account ([start a free trial](https://x.supabird.io/auth)). Usage is paid from your SupaBird credits (1 credit = $0.01; the Pro plan includes 600 a month). Posting and cross-posting: free (except X, $0.03 per post). AI writing, ideas, searches and public X data cost a few credits per call; 35 of the 85 tools never use credits. The agent shows the estimated cost and asks before every paid call.
 
 ## Install
 
