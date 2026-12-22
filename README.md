@@ -5,6 +5,8 @@
 [![SupaBird MCP connector](https://glama.ai/mcp/connectors/io.supabird/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.supabird/mcp)
 [![Listed on HookMCP](https://hookmcp.com/badge.svg)](https://hookmcp.com)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-farid18baku-supabird-mcp-a8097981/badge.svg)](https://www.tensorblock.co/mcp/servers/github-farid18baku-supabird-mcp-a8097981)
+
 The official remote MCP server for [SupaBird](https://supabird.io), your social media growth agent. Bring your SupaBird account into Claude, Cursor, VS Code, Google Antigravity, Gemini CLI or any MCP client: find viral content, write in your voice, and schedule posts across all major social media platforms.
 
 - **Endpoint:** `https://api.supabird.io/mcp`
