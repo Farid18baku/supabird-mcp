@@ -2,12 +2,12 @@
 
 [SupaBird](https://supabird.io) is a social media growth agent for X, LinkedIn, Threads, Bluesky, Instagram and TikTok. This guide connects a [Strands Agents](https://strandsagents.com) Python agent to the SupaBird MCP server at `https://api.supabird.io/mcp`, so the agent can read your calendar, drafts and reports, write in your style and schedule posts.
 
-Needs a SupaBird Pro or trial account. SupaBird is a paid service, and some actions use credits from your SupaBird wallet.
+SupaBird is a paid app with a free trial; there is no free plan. Some actions use credits from your SupaBird wallet.
 
 ## Requirements
 
 - Python 3.10 or later
-- A [SupaBird](https://supabird.io) Pro or trial account with your social accounts connected
+- A paid [SupaBird](https://supabird.io) account (or its free trial) with your social accounts connected
 - A model for Strands. The default is Amazon Bedrock, which needs AWS credentials with model access. See the [model providers](https://strandsagents.com/docs/user-guide/concepts/model-providers/) for others.
 - A browser on the same machine, and local port 3030 free for the sign-in redirect
 

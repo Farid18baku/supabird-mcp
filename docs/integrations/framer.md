@@ -57,7 +57,7 @@ Pick the networks: X, LinkedIn, Threads, Bluesky, Instagram and TikTok. For TikT
 ## Troubleshooting
 
 - **401, invalid key:** the key is wrong or was revoked. Create a new key in x.supabird.io under Profile, then API & Apps, and reconnect.
-- **402, needs Pro or trial:** your account needs an active free trial or plan. Start or renew it at [supabird.io](https://supabird.io), then try again.
+- **402, needs a plan or trial:** your account needs an active free trial or plan. Start or renew it at [supabird.io](https://supabird.io), then try again.
 - **429, too many requests:** wait a little and try again.
 - **No link for a CMS item:** publish the site first, and check the link in the editable field.
 

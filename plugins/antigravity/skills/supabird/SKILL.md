@@ -22,7 +22,7 @@ Authentication is OAuth with the user's SupaBird account (a paid app with a free
 
 ## Credits: what costs money
 
-SupaBird usage is paid from the user's SupaBird credit balance: **1 credit = $0.01**. The Pro plan includes 600 credits a month and users can buy top-ups. The MCP server needs SupaBird Pro or an active trial; when the balance reaches 0, the tools stop until the monthly credits renew or the user tops up. A tool uses credits only when it makes a paid call for the user (publishing on X, an AI model writing or ranking, a scraper reading another network, or reading public X data), and only when that provider answers. Prices follow the providers' list prices, so the figures below are estimates ("about" = a typical call, "up to" = the highest seen) and can change.
+SupaBird usage is paid from the user's SupaBird credit balance: **1 credit = $0.01**. The Pro plan includes 600 credits a month and users can buy top-ups. SupaBird is a paid app with a free trial; there is no free plan. The MCP server needs a plan or an active trial; when the balance reaches 0, the tools stop until the monthly credits renew or the user tops up. A tool uses credits only when it makes a paid call for the user (publishing on X, an AI model writing or ranking, a scraper reading another network, or reading public X data), and only when that provider answers. Prices follow the providers' list prices, so the figures below are estimates ("about" = a typical call, "up to" = the highest seen) and can change.
 
 | What | Tools | Credits per call |
 | --- | --- | --- |
