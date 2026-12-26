@@ -10,7 +10,7 @@ The official remote MCP server for [SupaBird](https://supabird.io), your social 
 - **Endpoint:** `https://api.supabird.io/mcp`
 - **Transport:** Streamable HTTP
 - **Auth:** OAuth 2.1 — your client opens a SupaBird sign-in page the first time it connects. No API key to copy.
-- **Requires:** a SupaBird account ([start a free trial](https://x.supabird.io/auth)). MCP usage is paid from your SupaBird credit wallet.
+- **Requires:** a SupaBird account. SupaBird is a paid app with a free trial; there is no free plan. [Start a free trial](https://x.supabird.io/auth). MCP usage is paid from your SupaBird credit wallet.
 
 ## What it can do
 

@@ -14,7 +14,7 @@ SupaBird is a social media growth agent. Its MCP tools work on the user's own Su
 
 ## Sign-in
 
-Authentication is OAuth with the user's SupaBird account (free trial available). Never ask for passwords or keys in the chat. If a SupaBird tool fails with an authentication error, tell the user how to sign in on the surface they use:
+Authentication is OAuth with the user's SupaBird account (a paid app with a free trial; no free plan). Never ask for passwords or keys in the chat. If a SupaBird tool fails with an authentication error, tell the user how to sign in on the surface they use:
 
 - **Antigravity CLI:** run `/mcp`, pick `supabird`, choose Authenticate, approve in the browser and paste the code back.
 - **Antigravity App / IDE:** open Customizations, then Installed, then MCP Servers, and click Authenticate next to `supabird`.
