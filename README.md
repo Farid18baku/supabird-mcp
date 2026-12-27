@@ -146,6 +146,9 @@ Chain it with Notion, Gmail, Drive, Slack and other MCP servers, e.g. "turn this
 ### Claude (claude.ai / Claude Desktop)
 Settings → Connectors → **Add custom connector** → URL `https://api.supabird.io/mcp` → Connect, then sign in to SupaBird.
 
+### Perplexity
+Plugins → **Add custom** → **Add MCP connector** → **Remote** → URL `https://api.supabird.io/mcp`, authentication OAuth, transport Streamable HTTP → add it, then choose **Connect** and sign in to SupaBird. Perplexity offers custom connectors only on some of its plans.
+
 ### Claude Code
 ```bash
 claude mcp add --transport http supabird https://api.supabird.io/mcp
