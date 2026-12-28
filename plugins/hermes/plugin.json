@@ -1,0 +1,23 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "supabird",
+  "version": "1.0.0",
+  "description": "SupaBird social media growth agent: find posts and ideas, write in your voice, schedule and publish to your connected accounts, review performance. Paid app with a free trial; no free plan.",
+  "author": {
+    "name": "SupaBird",
+    "url": "https://supabird.io"
+  },
+  "homepage": "https://supabird.io",
+  "repository": "https://github.com/Farid18baku/supabird-mcp",
+  "license": "MIT",
+  "keywords": ["social-media", "scheduling", "content", "marketing", "mcp"],
+  "extensions": {
+    "com.nousresearch.hermes": {
+      "servers": {
+        "supabird": {
+          "trust": "untrusted"
+        }
+      }
+    }
+  }
+}
