@@ -1,0 +1,96 @@
+<?php
+	declare(strict_types=1);
+	/** @var SupaBirdExtension $this */
+	$escape = static fn (string $text): string => htmlspecialchars($text, ENT_QUOTES, 'UTF-8');
+	$hasKey = $this->apiKey() !== '';
+	$socialSet = $this->getUserConfigurationString('social_set') ?? '';
+	$sets = $this->socialSets;
+	if ($socialSet !== '' && !in_array($socialSet, array_column($sets, 'id'), true)) {
+		$sets[] = ['id' => $socialSet, 'name' => $socialSet];	// Keep the choice when the list can't be loaded
+	}
+?>
+<p><img src="<?= $this->getFileUrl('supabird.svg') ?>" width="48" height="48" alt="SupaBird" /></p>
+<p><?= _t('ext.supabird.config.intro') ?></p>
+
+<form action="<?= _url('extension', 'configure', 'e', urlencode($this->getName())) ?>" method="post" data-auto-leave-validation="1">
+	<input type="hidden" name="_csrf" value="<?= FreshRSS_Auth::csrfToken() ?>" />
+
+	<div class="form-group">
+		<label class="group-name" for="supabird_api_key"><?= _t('ext.supabird.config.api_key') ?></label>
+		<div class="group-controls">
+			<input type="password" name="api_key" id="supabird_api_key" autocomplete="new-password" spellcheck="false"
+				placeholder="<?= $hasKey ? _t('ext.supabird.config.key_saved') : 'sb_live_…' ?>" />
+			<p class="help"><?= _t('ext.supabird.config.api_key_help') ?>
+				<a href="https://x.supabird.io/dashboard?tab=account&amp;view=api" target="_blank" rel="noreferrer">x.supabird.io</a></p>
+			<?php if ($hasKey) { ?>
+				<label class="checkbox" for="supabird_remove_key">
+					<input type="checkbox" name="remove_key" id="supabird_remove_key" value="1" />
+					<?= _t('ext.supabird.config.remove_key') ?>
+				</label>
+			<?php } ?>
+		</div>
+	</div>
+
+	<div class="form-group">
+		<label class="group-name" for="supabird_social_set"><?= _t('ext.supabird.config.social_set') ?></label>
+		<div class="group-controls">
+			<select name="social_set" id="supabird_social_set">
+				<option value=""><?= _t('ext.supabird.config.default_set') ?></option>
+				<?php foreach ($sets as $set) { ?>
+					<option value="<?= $escape($set['id']) ?>"<?= $set['id'] === $socialSet ? ' selected="selected"' : '' ?>><?= $escape($set['name']) ?></option>
+				<?php } ?>
+			</select>
+			<p class="help"><?= $this->socialSetsError !== '' ? $escape($this->socialSetsError) : _t('ext.supabird.config.' . ($this->socialSets === [] ? 'social_set_help' : 'social_set_loaded')) ?></p>
+		</div>
+	</div>
+
+	<div class="form-group">
+		<span class="group-name"><?= _t('ext.supabird.config.networks') ?></span>
+		<div class="group-controls">
+			<?php foreach (SupaBirdExtension::NETWORKS as $network => $label) { ?>
+				<label class="checkbox" for="supabird_network_<?= $network ?>">
+					<input type="checkbox" name="networks[]" id="supabird_network_<?= $network ?>" value="<?= $network ?>"<?=
+						in_array($network, $this->networks(), true) ? ' checked="checked"' : '' ?> />
+					<?= $label ?>
+				</label>
+			<?php } ?>
+			<p class="help"><?= _t('ext.supabird.config.networks_help') ?></p>
+		</div>
+	</div>
+
+	<div class="form-group">
+		<label class="group-name" for="supabird_template"><?= _t('ext.supabird.config.template') ?></label>
+		<div class="group-controls">
+			<textarea name="template" id="supabird_template" rows="5" maxlength="5000"><?= "\n" . $escape($this->template()) ?></textarea>
+			<p class="help"><?= _t('ext.supabird.config.template_help') ?></p>
+		</div>
+	</div>
+
+	<div class="form-group">
+		<label class="group-name" for="supabird_shortcut"><?= _t('ext.supabird.config.shortcut') ?></label>
+		<div class="group-controls">
+			<input type="text" name="shortcut" id="supabird_shortcut" maxlength="1" size="2"
+				value="<?= $escape($this->getUserConfigurationString('shortcut') ?? '') ?>" />
+			<p class="help"><?= _t('ext.supabird.config.shortcut_help') ?></p>
+		</div>
+	</div>
+
+	<div class="form-group">
+		<span class="group-name"><?= _t('ext.supabird.config.scheduling') ?></span>
+		<div class="group-controls">
+			<label class="checkbox" for="supabird_schedule">
+				<input type="checkbox" name="schedule" id="supabird_schedule" value="1"<?=
+					($this->getUserConfigurationBool('schedule') ?? false) ? ' checked="checked"' : '' ?> />
+				<?= _t('ext.supabird.config.schedule') ?>
+			</label>
+		</div>
+	</div>
+
+	<div class="form-group form-actions">
+		<div class="group-controls">
+			<button type="submit" name="supabird_action" value="save" class="btn btn-important"><?= _t('gen.action.submit') ?></button>
+			<button type="submit" name="supabird_action" value="test" class="btn"><?= _t('ext.supabird.config.test') ?></button>
+			<button type="reset" class="btn"><?= _t('gen.action.cancel') ?></button>
+		</div>
+	</div>
+</form>

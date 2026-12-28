@@ -1,0 +1,8 @@
+{
+	"name": "SupaBird",
+	"author": "SupaBird",
+	"description": "Save an article as a social media post draft in <a href=\"https://supabird.io\">SupaBird</a>, or schedule it. Needs a SupaBird account (paid, with a free trial).",
+	"version": "1.0.0",
+	"entrypoint": "SupaBird",
+	"type": "user"
+}

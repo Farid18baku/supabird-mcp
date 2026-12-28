@@ -1,0 +1,50 @@
+.item.supabird .supabird-button {
+	display: block;
+	width: 100%;
+	height: 100%;
+	padding: 0;
+	cursor: pointer;
+	text-align: center;
+}
+
+.item.supabird .supabird-button:disabled {
+	cursor: progress;
+	opacity: 0.4;
+}
+
+.item.supabird .supabird-button img.icon {
+	display: inline-block;
+	width: 1rem;
+	height: 1rem;
+	vertical-align: middle;
+}
+
+/* On a phone the bottom bar is full: our icons take less room there */
+@media (max-width: 840px) {
+	.flux_content ul.bottom .item.manage.supabird {
+		width: 1.5rem;
+	}
+}
+
+#notification.supabird-note {
+	position: fixed;
+}
+
+.supabird-dialog {
+	max-width: 90vw;
+	/* Follow the theme: a dialog is white with black text otherwise */
+	background-color: var(--frss-background-color, Canvas);
+	color: inherit;
+	border: 1px solid var(--frss-border-color, #888);
+	border-radius: 4px;
+}
+
+.supabird-dialog label,
+.supabird-dialog input {
+	display: block;
+	margin-bottom: 0.75rem;
+}
+
+.supabird-dialog button {
+	margin-inline-end: 0.5rem;
+}
