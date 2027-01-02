@@ -14,7 +14,7 @@ The official remote MCP server for [SupaBird](https://supabird.io), your social 
 
 ## What it can do
 
-67 tools:
+The main tools:
 
 ### Writing
 
@@ -45,6 +45,8 @@ The official remote MCP server for [SupaBird](https://supabird.io), your social 
 | `get_scheduled_posts` | Upcoming scheduled posts and reposts |
 | `unschedule_post` | Cancel a queued post (it moves back to Drafts) |
 | `get_drafts` | Your saved drafts |
+| `save_draft` | Save a post or thread to your drafts without scheduling it |
+| `edit_post` | Change a draft or a scheduled post: text, thread, time, media or the text one network gets |
 | `cross_post` | Send an existing post to LinkedIn, Threads, Bluesky, Instagram or TikTok |
 | `get_published_urls` | Public links to a published post on every platform |
 | `get_connected_socials` | Which social accounts are connected, plus character limits |
@@ -79,6 +81,13 @@ The official remote MCP server for [SupaBird](https://supabird.io), your social 
 | `filter_posts` | Filter posts loaded from a list or community by what you describe |
 | `get_content_machine_feed` | Your Content Machine feed: the posts SupaBird picked for you today, per search |
 | `save_content_machine_post` | Save a post from your Content Machine feed to your library |
+| `find_more_content_machine_posts` | Find a fresh set of posts for one search now (uses credits) |
+| `skip_content_machine_post` | Skip a post in your feed, so the search shows fewer like it |
+| `write_from_content_machine_post` | Write an original post in your voice from the idea of a Content Machine post |
+| `get_content_machine_searches` | Your Content Machine searches, with the networks and filters of each |
+| `create_content_machine_search` | Create a search from a description of the posts you want (uses credits to find the first posts) |
+| `update_content_machine_search` | Change a search: its words, networks, filters or social set |
+| `delete_content_machine_search` | Delete a search and its feed; saved posts stay in your library |
 | `search_users` | Search accounts by keyword |
 | `get_trends` | Trending topics for a location |
 | `get_article` | Read an X Article |
